@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1755852736722,
+    "name": "PTU Enhancement",
+    "services": [
+      {
+        "serviceName": "wingcoresystem",
+        "featureBranch": "main-PCD-125",
+        "localBranch": "enhance/PCD-127-ptu-enhancement"
+      }
+    ],
+    "configs": [
+      {
+        "type": "script",
+        "key": "PS",
+        "value": "SELECT f.* FROM BWING.STTM_CUSTOMER C --INNER JOIN BWING.STTM_CUST_PERSONAL P ON C.CUSTOMER_NO = P.CUSTOMER_NO --INNER JOIN BWING.STTM_CUST_ACCOUNT AC ON C.CUSTOMER_NO = AC.CUST_NO LEFT JOIN BWING.CSTM_FUNCTION_USERDEF_FIELDS F ON C.CUSTOMER_NO||'~'=F.REC_KEY AND F.FUNCTION_ID='STDCIF' WHERE c.CUSTOMER_NO ='000153669';",
+        "priority": 1
+      },
+      {
+        "type": "properties",
+        "key": "test",
+        "value": "SELECT f.* FROM BWING.STTM_CUSTOMER C --INNER JOIN BWING.STTM_CUST_PERSONAL P ON C.CUSTOMER_NO = P.CUSTOMER_NO --INNER JOIN BWING.STTM_CUST_ACCOUNT AC ON C.CUSTOMER_NO = AC.CUST_NO LEFT JOIN BWING.CSTM_FUNCTION_USERDEF_FIELDS F ON C.CUSTOMER_NO||'~'=F.REC_KEY AND F.FUNCTION_ID='STDCIF' WHERE c.CUSTOMER_NO ='000153669';",
+        "priority": 2
+      }
+    ],
+    "createdAt": "2025-08-22T08:52:16.722Z"
+  }
+]
